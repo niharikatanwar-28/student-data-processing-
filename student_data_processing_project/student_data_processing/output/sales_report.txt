@@ -1,0 +1,21 @@
+==================== SALES SUMMARY REPORT ====================
+Total orders        : 16
+Total revenue       : 0.00
+Average order value : 0.00
+
+Revenue by Region:
+region
+East     0.0
+North    0.0
+South    0.0
+West     0.0
+
+Revenue by Category:
+category
+Electronics    0.0
+Furniture      0.0
+Stationery     0.0
+
+Worst product : Chair (0.00)
+Best product  : Stapler (0.00)
+Best month    : 2026-03

@@ -1,0 +1,17 @@
+order_id,product,category,region,quantity,unit_price,order_date
+5001,Laptop,Electronics,North,3,45000,2026-03-14
+5002,Mouse,Electronics,South,10,500,2026-03-15
+5003,Chair,Furniture,East,5,2500,2026-03-16
+5004,Keyboard,Electronics,West,8,1200,2026-03-17
+5005,Desk,Furniture,North,4,5500,2026-04-01
+5006,Notebook,Stationery,South,20,50,2026-04-03
+5007,Laptop,Electronics,East,2,45000,2026-04-05
+5008,Pen,Stationery,West,50,10,2026-04-08
+5009,Monitor,Electronics,North,6,12000,2026-04-10
+5010,Chair,Furniture,South,3,2500,2026-05-01
+5011,Stapler,Stationery,East,5,200,2026-05-04
+5012,Desk,Furniture,West,2,5500,2026-05-07
+5013,Mouse,Electronics,North,15,500,2026-05-09
+5014,Laptop,Electronics,South,1,45000,2026-05-12
+5015,Notebook,Stationery,East,30,50,2026-05-15
+5016,Pen,Stationery,North,-2,10,2026-05-20

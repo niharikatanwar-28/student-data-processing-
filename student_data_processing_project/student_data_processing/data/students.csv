@@ -1,0 +1,17 @@
+student_id,name,department,gender,maths,science,english,attendance_pct,city
+101,Asha Rao,CSE,F,92,88,79,95,Pune
+102,Ravi Kumar,ECE,M,67,72,,81.5,Delhi
+103,Meena Iyer,CSE,F,45,52,58,60,Chennai
+101,Asha Rao,CSE,F,92,88,79,95,Pune
+104,Sameer Khan,MECH,M,,66,70,74,Delhi
+105,Kiran Das,CSE,M,88,91,85,88,Mumbai
+106,Neha Singh,CSE,F,82,89,86,79,Delhi
+107,Arjun Patel,ECE,M,75,80,77,91,Pune
+108,Priya Sharma,MECH,F,65,70,72,85,Jaipur
+109,Rahul Verma,ECE,M,55,60,63,68,Delhi
+110,Ananya Roy,CSE,F,95,93,91,97,Kolkata
+111,Vikram Rao,MECH,M,72,68,75,76,Chennai
+112,Isha Mehta,ECE,F,84,87,82,93,Mumbai
+113,Karan Shah,CSE,M,61,65,69,72,Surat
+114,Sneha Das,MECH,F,90,88,92,96,Pune
+115,Dev Malhotra,ECE,M,105,78,80,82,Delhi

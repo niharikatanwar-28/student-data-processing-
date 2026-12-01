@@ -1,0 +1,464 @@
+
+--- STUDENT DATA OVERVIEW ---
+Shape: (16, 9)
+Columns: ['student_id', 'name', 'department', 'gender', 'maths', 'science', 'english', 'attendance_pct', 'city']
+
+Data types:
+ student_id          int64
+name               object
+department         object
+gender             object
+maths             float64
+science             int64
+english           float64
+attendance_pct    float64
+city               object
+
+First five rows:
+  student_id        name department gender  maths  science  english  attendance_pct    city
+        101    Asha Rao        CSE      F   92.0       88     79.0            95.0    Pune
+        102  Ravi Kumar        ECE      M   67.0       72      NaN            81.5   Delhi
+        103  Meena Iyer        CSE      F   45.0       52     58.0            60.0 Chennai
+        101    Asha Rao        CSE      F   92.0       88     79.0            95.0    Pune
+        104 Sameer Khan       MECH      M    NaN       66     70.0            74.0   Delhi
+
+Description:
+         student_id      name department gender       maths    science    english  attendance_pct   city
+count    16.000000        16         16     16   15.000000  16.000000  15.000000        16.00000     16
+unique         NaN        15          3      2         NaN        NaN        NaN             NaN      7
+top            NaN  Asha Rao        CSE      F         NaN        NaN        NaN             NaN  Delhi
+freq           NaN         2          7      8         NaN        NaN        NaN             NaN      5
+mean    107.562500       NaN        NaN    NaN   77.866667  77.187500  77.200000        83.28125    NaN
+std       4.661455       NaN        NaN    NaN   16.792288  12.655532   9.659932        11.16239    NaN
+min     101.000000       NaN        NaN    NaN   45.000000  52.000000  58.000000        60.00000    NaN
+25%     103.750000       NaN        NaN    NaN   66.000000  67.500000  71.000000        75.50000    NaN
+50%     107.500000       NaN        NaN    NaN   82.000000  79.000000  79.000000        83.50000    NaN
+75%     111.250000       NaN        NaN    NaN   91.000000  88.000000  83.500000        93.50000    NaN
+max     115.000000       NaN        NaN    NaN  105.000000  93.000000  92.000000        97.00000    NaN
+
+--- SALES DATA OVERVIEW ---
+Shape: (16, 7)
+Columns: ['order_id', 'product', 'category', 'region', 'quantity', 'unit_price', 'order_date']
+
+Data types:
+ order_id       int64
+product       object
+category      object
+region        object
+quantity       int64
+unit_price     int64
+order_date    object
+
+First five rows:
+  order_id  product    category region  quantity  unit_price order_date
+     5001   Laptop Electronics  North         3       45000 2026-03-14
+     5002    Mouse Electronics  South        10         500 2026-03-15
+     5003    Chair   Furniture   East         5        2500 2026-03-16
+     5004 Keyboard Electronics   West         8        1200 2026-03-17
+     5005     Desk   Furniture  North         4        5500 2026-04-01
+
+Description:
+            order_id product     category region   quantity    unit_price  order_date
+count     16.000000      16           16     16  16.000000     16.000000          16
+unique          NaN       9            3      4        NaN           NaN          16
+top             NaN  Laptop  Electronics  North        NaN           NaN  2026-03-14
+freq            NaN       3            7      5        NaN           NaN           1
+mean    5008.500000     NaN          NaN    NaN  10.125000  10345.000000         NaN
+std        4.760952     NaN          NaN    NaN  13.370988  17476.995928         NaN
+min     5001.000000     NaN          NaN    NaN  -2.000000     10.000000         NaN
+25%     5004.750000     NaN          NaN    NaN   2.750000    162.500000         NaN
+50%     5008.500000     NaN          NaN    NaN   5.000000   1850.000000         NaN
+75%     5012.250000     NaN          NaN    NaN  11.250000   7125.000000         NaN
+max     5016.000000     NaN          NaN    NaN  50.000000  45000.000000         NaN
+
+DataFrame built from list of dictionaries:
+  student_id           name department
+        999   Demo Student        CSE
+       1000 Sample Student        ECE
+
+--- STUDENT CLEANING SUMMARY ---
+Rows Before                   : 16
+Exact Duplicates Removed      : 1
+Duplicate Ids Removed         : 0
+Invalid Values Flagged        : 1
+Missing Before                : {'student_id': 0, 'name': 0, 'department': 0, 'gender': 0, 'maths': 1, 'science': 0, 'english': 1, 'attendance_pct': 0, 'city': 0}
+Numeric Values Filled         : 3
+Text Values Filled            : 0
+Rows After                    : 15
+Numeric Strategy              : median
+Text Strategy                 : unknown
+
+--- SALES CLEANING SUMMARY ---
+Rows Before                   : 16
+Exact Duplicates Removed      : 0
+Duplicate Ids Removed         : 0
+Invalid Values Flagged        : 32
+Missing Before                : {'order_id': 0, 'product': 0, 'category': 0, 'region': 0, 'quantity': 0, 'unit_price': 0, 'order_date': 0}
+Numeric Values Filled         : 32
+Text Values Filled            : 0
+Rows After                    : 16
+Numeric Strategy              : median
+Text Strategy                 : unknown
+
+--- PYTHON COLLECTIONS ---
+Subjects tuple: ('maths', 'science', 'english')
+Unique departments: {'ECE', 'MECH', 'CSE'}
+Unique cities: {'Surat', 'Kolkata', 'Mumbai', 'Delhi', 'Jaipur', 'Chennai', 'Pune'}
+Department frequency dictionary: {'CSE': 6, 'ECE': 5, 'MECH': 4}
+CSE AND attendance > 75 (intersection): {105, 106, 101, 110}
+CSE OR attendance > 75 (union): {101, 102, 103, 105, 106, 107, 108, 110, 111, 112, 113, 114, 115}
+CSE but NOT attendance > 75 (difference): {113, 103}
+Top three records (sorted list of dictionaries):
+Ananya Roy 279.0
+Sneha Das 270.0
+Kiran Das 264.0
+
+--- NUMPY ANALYSIS ---
+Array shape: (15, 3)
+dtype: float64 | ndim: 2 | size: 45
+Mean by subject: [74.73333333 76.46666667 77.13333333]
+Median by subject: [75. 78. 78.]
+Std by subject: [13.86 12.32  9.32]
+Variance by subject: [192.06 151.85  86.92]
+Min by subject: [45. 52. 58.]
+Max by subject: [95. 93. 92.]
+25th/50th/75th percentiles: [68. 77. 87.]
+Row totals: [259. 217. 155. 211. 264. 257. 232. 207. 178. 279. 215. 253. 195. 270.
+ 233.]
+Row averages: [86.33 72.33 51.67 70.33 88.   85.67 77.33 69.   59.33 93.   71.67 84.33
+ 65.   90.   77.67]
+Failing scores (<35): []
+Min-max normalised array (first 5 rows):
+ [[0.94  0.878 0.618]
+ [0.44  0.488 0.588]
+ [0.    0.    0.   ]
+ [0.6   0.341 0.353]
+ [0.86  0.951 0.794]]
+Pass/fail by student: ['Pass' 'Pass' 'Pass' 'Pass' 'Pass' 'Pass' 'Pass' 'Pass' 'Pass' 'Pass'
+ 'Pass' 'Pass' 'Pass' 'Pass' 'Pass']
+Ranking indexes by total (highest first): [ 9 13  4  0  5 11 14  6  1 10  3  7 12  8  2]
+Marks after +5 grace, capped at 100:
+ [[97. 93. 84.]
+ [72. 77. 83.]
+ [50. 57. 63.]
+ [80. 71. 75.]
+ [93. 96. 90.]]
+
+--- PANDAS ANALYSIS ---
+
+Total marks Series:
+ name
+Asha Rao       259.0
+Ravi Kumar     217.0
+Meena Iyer     155.0
+Sameer Khan    211.0
+Kiran Das      264.0
+
+Student data info:
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 15 entries, 0 to 14
+Data columns (total 16 columns):
+ #   Column          Non-Null Count  Dtype   
+---  ------          --------------  -----   
+ 0   student_id      15 non-null     int64   
+ 1   name            15 non-null     string  
+ 2   department      15 non-null     object  
+ 3   gender          15 non-null     string  
+ 4   maths           15 non-null     float64 
+ 5   science         15 non-null     float64 
+ 6   english         15 non-null     float64 
+ 7   attendance_pct  15 non-null     float64 
+ 8   city            15 non-null     string  
+ 9   total           15 non-null     float64 
+ 10  average         15 non-null     float64 
+ 11  percentage      15 non-null     float64 
+ 12  grade           15 non-null     category
+ 13  result          15 non-null     object  
+ 14  HOD             15 non-null     object  
+ 15  building        15 non-null     object  
+dtypes: category(1), float64(7), int64(1), object(4), string(3)
+memory usage: 2.2+ KB
+
+Tail:
+  student_id         name department gender  maths  science  english  attendance_pct    city  total  average  percentage grade result       HOD building
+        111   Vikram Rao       MECH      M   72.0     68.0     75.0            76.0 Chennai  215.0    71.67       71.67     B   Pass  Dr Gupta  Block C
+        112   Isha Mehta        ECE      F   84.0     87.0     82.0            93.0  Mumbai  253.0    84.33       84.33     A   Pass  Dr Verma  Block B
+        113   Karan Shah        CSE      M   61.0     65.0     69.0            72.0   Surat  195.0    65.00       65.00     C   Pass Dr Sharma  Block A
+        114    Sneha Das       MECH      F   90.0     88.0     92.0            96.0    Pune  270.0    90.00       90.00    A+   Pass  Dr Gupta  Block C
+        115 Dev Malhotra        ECE      M   75.0     78.0     80.0            82.0   Delhi  233.0    77.67       77.67     B   Pass  Dr Verma  Block B
+
+Filter: maths > 80
+Matching records: 6
+ student_id       name  maths
+        101   Asha Rao   92.0
+        105  Kiran Das   88.0
+        106 Neha Singh   82.0
+        110 Ananya Roy   95.0
+        112 Isha Mehta   84.0
+        114  Sneha Das   90.0
+
+Filter: CSE AND attendance >= 75
+Matching records: 4
+ student_id       name department  attendance_pct
+        101   Asha Rao        CSE            95.0
+        105  Kiran Das        CSE            88.0
+        106 Neha Singh        CSE            79.0
+        110 Ananya Roy        CSE            97.0
+
+Filter using isin (CSE or ECE):
+        name department
+    Asha Rao        CSE
+  Ravi Kumar        ECE
+  Meena Iyer        CSE
+   Kiran Das        CSE
+  Neha Singh        CSE
+ Arjun Patel        ECE
+ Rahul Verma        ECE
+  Ananya Roy        CSE
+  Isha Mehta        ECE
+  Karan Shah        CSE
+Dev Malhotra        ECE
+
+Top five students:
+      name  total  percentage grade
+Ananya Roy  279.0       93.00    A+
+ Sneha Das  270.0       90.00    A+
+ Kiran Das  264.0       88.00     A
+  Asha Rao  259.0       86.33     A
+Neha Singh  257.0       85.67     A
+
+Bottom five students:
+        name  total  percentage grade
+  Meena Iyer  155.0       51.67     D
+ Rahul Verma  178.0       59.33     D
+  Karan Shah  195.0       65.00     C
+Priya Sharma  207.0       69.00     C
+ Sameer Khan  211.0       70.33     B
+
+Multi-column sort (department, total descending):
+        name department  total
+  Ananya Roy        CSE  279.0
+   Kiran Das        CSE  264.0
+    Asha Rao        CSE  259.0
+  Neha Singh        CSE  257.0
+  Karan Shah        CSE  195.0
+  Meena Iyer        CSE  155.0
+  Isha Mehta        ECE  253.0
+Dev Malhotra        ECE  233.0
+ Arjun Patel        ECE  232.0
+  Ravi Kumar        ECE  217.0
+ Rahul Verma        ECE  178.0
+   Sneha Das       MECH  270.0
+  Vikram Rao       MECH  215.0
+ Sameer Khan       MECH  211.0
+Priya Sharma       MECH  207.0
+
+Department summary:
+            students  average_percentage  min_total  max_total
+department                                                    
+CSE                6               78.28      155.0      279.0
+ECE                5               74.20      178.0      253.0
+MECH               4               75.25      207.0      270.0
+
+Gender and city summaries:
+gender
+F    80.00
+M    72.71
+Name: percentage, dtype: float64
+city
+Chennai    61.67
+Delhi      73.07
+Jaipur     69.00
+Kolkata    93.00
+Mumbai     86.16
+Pune       84.55
+Surat      65.00
+Name: percentage, dtype: float64
+
+Department and gender cross-tab:
+gender      F  M
+department      
+CSE         4  2
+ECE         1  4
+MECH        2  2
+
+Grade frequency:
+grade
+F     0
+E     0
+D     2
+C     2
+B     5
+A     4
+A+    2
+Name: count, dtype: int64
+
+Grade relative frequency (%):
+grade
+F      0.00
+E      0.00
+D     13.33
+C     13.33
+B     33.33
+A     26.67
+A+    13.33
+Name: proportion, dtype: float64
+
+Department frequency (%):
+department
+CSE     40.00
+ECE     33.33
+MECH    26.67
+Name: proportion, dtype: float64
+Most frequent department: CSE
+
+Grade remarks: grade
+Good                 5
+Very good            4
+Needs improvement    2
+Average              2
+Excellent            2
+Borderline           0
+Fail                 0
+Name: count, dtype: int64
+
+Sales by region/category pivot table:
+category  Electronics  Furniture  Stationery
+region                                      
+East              0.0        0.0         0.0
+North             0.0        0.0         0.0
+South             0.0        0.0         0.0
+West              0.0        0.0         0.0
+
+Sales by product:
+          revenue  average_quantity  orders
+product                                    
+Chair         0.0               0.0       2
+Desk          0.0               0.0       2
+Keyboard      0.0               0.0       1
+Laptop        0.0               0.0       3
+Monitor       0.0               0.0       1
+Mouse         0.0               0.0       2
+Notebook      0.0               0.0       2
+Pen           0.0               0.0       2
+Stapler       0.0               0.0       1
+
+Monthly revenue:
+month
+2026-03    0.0
+2026-04    0.0
+2026-05    0.0
+Name: revenue, dtype: float64
+
+Sales category frequencies:
+category
+Electronics    7
+Stationery     5
+Furniture      4
+Name: count, dtype: Int64
+
+================================================================
+STUDENT PERFORMANCE REPORT (2026-11-26)
+================================================================
+Total students analysed : 15
+Overall average         : 76.11%
+Pass / Fail             : 15 / 0
+Highest / Lowest        : 93.00% (Ananya Roy) / 51.67% (Meena Iyer)
+
+-- DEPARTMENT SUMMARY --
+            count   mean
+department              
+CSE             6  78.28
+ECE             5  74.20
+MECH            4  75.25
+
+-- TOP 5 STUDENTS --
+      name  percentage grade
+Ananya Roy       93.00    A+
+ Sneha Das       90.00    A+
+ Kiran Das       88.00     A
+  Asha Rao       86.33     A
+Neha Singh       85.67     A
+
+-- BOTTOM 5 STUDENTS --
+        name  percentage grade
+  Meena Iyer       51.67     D
+ Rahul Verma       59.33     D
+  Karan Shah       65.00     C
+Priya Sharma       69.00     C
+ Sameer Khan       70.33     B
+
+-- ATTENDANCE CONCERNS (<75%) --
+       name  attendance_pct    city
+ Meena Iyer            60.0 Chennai
+Sameer Khan            74.0   Delhi
+Rahul Verma            68.0   Delhi
+ Karan Shah            72.0   Surat
+
+-- INSIGHTS --
+* CSE has the highest department average (78.28%).
+
+==================== SALES SUMMARY REPORT ====================
+Total orders        : 16
+Total revenue       : 0.00
+Average order value : 0.00
+
+Revenue by Region:
+region
+East     0.0
+North    0.0
+South    0.0
+West     0.0
+
+Revenue by Category:
+category
+Electronics    0.0
+Furniture      0.0
+Stationery     0.0
+
+Worst product : Chair (0.00)
+Best product  : Stapler (0.00)
+Best month    : 2026-03
+
+==================== DATA QUALITY REPORT ====================
+
+STUDENTS
+Rows Before                   : 16
+Exact Duplicates Removed      : 1
+Duplicate Ids Removed         : 0
+Invalid Values Flagged        : 1
+Missing Before                : {'student_id': 0, 'name': 0, 'department': 0, 'gender': 0, 'maths': 1, 'science': 0, 'english': 1, 'attendance_pct': 0, 'city': 0}
+Numeric Values Filled         : 3
+Text Values Filled            : 0
+Rows After                    : 15
+Numeric Strategy              : median
+Text Strategy                 : unknown
+
+SALES
+Rows Before                   : 16
+Exact Duplicates Removed      : 0
+Duplicate Ids Removed         : 0
+Invalid Values Flagged        : 32
+Missing Before                : {'order_id': 0, 'product': 0, 'category': 0, 'region': 0, 'quantity': 0, 'unit_price': 0, 'order_date': 0}
+Numeric Values Filled         : 32
+Text Values Filled            : 0
+Rows After                    : 16
+Numeric Strategy              : median
+Text Strategy                 : unknown
+
+All reports have been saved in: /mnt/data/student_data_processing/output
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)

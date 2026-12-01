@@ -1,0 +1,40 @@
+================================================================
+STUDENT PERFORMANCE REPORT (2026-11-26)
+================================================================
+Total students analysed : 15
+Overall average         : 76.11%
+Pass / Fail             : 15 / 0
+Highest / Lowest        : 93.00% (Ananya Roy) / 51.67% (Meena Iyer)
+
+-- DEPARTMENT SUMMARY --
+            count   mean
+department              
+CSE             6  78.28
+ECE             5  74.20
+MECH            4  75.25
+
+-- TOP 5 STUDENTS --
+      name  percentage grade
+Ananya Roy       93.00    A+
+ Sneha Das       90.00    A+
+ Kiran Das       88.00     A
+  Asha Rao       86.33     A
+Neha Singh       85.67     A
+
+-- BOTTOM 5 STUDENTS --
+        name  percentage grade
+  Meena Iyer       51.67     D
+ Rahul Verma       59.33     D
+  Karan Shah       65.00     C
+Priya Sharma       69.00     C
+ Sameer Khan       70.33     B
+
+-- ATTENDANCE CONCERNS (<75%) --
+       name  attendance_pct    city
+ Meena Iyer            60.0 Chennai
+Sameer Khan            74.0   Delhi
+Rahul Verma            68.0   Delhi
+ Karan Shah            72.0   Surat
+
+-- INSIGHTS --
+* CSE has the highest department average (78.28%).

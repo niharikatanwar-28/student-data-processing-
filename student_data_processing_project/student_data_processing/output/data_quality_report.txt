@@ -1,0 +1,25 @@
+==================== DATA QUALITY REPORT ====================
+
+STUDENTS
+Rows Before                   : 16
+Exact Duplicates Removed      : 1
+Duplicate Ids Removed         : 0
+Invalid Values Flagged        : 1
+Missing Before                : {'student_id': 0, 'name': 0, 'department': 0, 'gender': 0, 'maths': 1, 'science': 0, 'english': 1, 'attendance_pct': 0, 'city': 0}
+Numeric Values Filled         : 3
+Text Values Filled            : 0
+Rows After                    : 15
+Numeric Strategy              : median
+Text Strategy                 : unknown
+
+SALES
+Rows Before                   : 16
+Exact Duplicates Removed      : 0
+Duplicate Ids Removed         : 0
+Invalid Values Flagged        : 32
+Missing Before                : {'order_id': 0, 'product': 0, 'category': 0, 'region': 0, 'quantity': 0, 'unit_price': 0, 'order_date': 0}
+Numeric Values Filled         : 32
+Text Values Filled            : 0
+Rows After                    : 16
+Numeric Strategy              : median
+Text Strategy                 : unknown
